@@ -16,6 +16,7 @@ int main() {
  scanf("%d", &n);
  for (i = 0; i < n; i++) {
     printf("Enter id name salary:");
+    
     scanf("%d %s %f", &e[i].id,e[i].name, &e[i].salary);
     total += e[i].salary;
 
